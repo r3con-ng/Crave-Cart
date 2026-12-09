@@ -49,3 +49,7 @@ Edit [`data/products.json`](data/products.json) to change the dishes shown in th
 ## Demo behavior
 
 Sign-in and checkout demonstrate the interface only. They do not create accounts, submit orders, or process payments. Cart data stays in the current browser and is not sent to a server. Menu prices are sample values.
+
+## AI-assisted development
+
+AI tools support parts of the research, planning, implementation, debugging, integration, and documentation workflow. The project owner directs the work, evaluates suggestions, chooses changes, and remains responsible for review and validation. AI output is not assumed correct. See [AI_WORKFLOW.md](AI_WORKFLOW.md); project scope and limitations above remain authoritative.
